@@ -1,0 +1,37 @@
+{
+  "manifest_version": 3,
+  "name": "Degiro JSON Exporter (local)",
+  "version": "0.1.0",
+  "description": "Adds an 'Export Portfolio JSON' button to DEGIRO Portfolio and downloads a JSON snapshot of positions. DOM-only, no network.",
+  "permissions": [],
+  "host_permissions": [],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://trader.degiro.nl/*",
+        "https://www.degiro.nl/*",
+        "https://*.degiro.nl/*",
+        "https://trader.degiro.de/*",
+        "https://www.degiro.de/*",
+        "https://*.degiro.de/*",
+        "https://trader.degiro.fr/*",
+        "https://www.degiro.fr/*",
+        "https://*.degiro.fr/*",
+        "https://trader.degiro.it/*",
+        "https://www.degiro.it/*",
+        "https://*.degiro.it/*",
+        "https://trader.degiro.es/*",
+        "https://www.degiro.es/*",
+        "https://*.degiro.es/*",
+        "https://trader.degiro.be/*",
+        "https://www.degiro.be/*",
+        "https://*.degiro.be/*"
+      ],
+      "js": ["content_script.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "Degiro JSON Exporter"
+  }
+}
